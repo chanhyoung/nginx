@@ -1,0 +1,13 @@
+docker pull nginx
+docker run -d -p 80:80 --name my-nginx nginx
+docker exec -it my-nginx bin/bash
+
+ /usr/share/nginx/html
+ 로그 :  cd /var/log/nginx
+ 설정파일 : 
+  /etc/nginx/nginx.conf
+
+nginx -t
+nginx -s reload
+
+systemctl status nginx 
